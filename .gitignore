@@ -20,3 +20,9 @@ assets/render/
 tools/render.mjs
 tools/compose_scene.py
 tools/midshots.mjs
+
+# catatan kerja lokal
+BUILD_LOG.md
+PRD_TRIU_SCROLL_DECK.md
+CLAUDE.md
+.claude/
